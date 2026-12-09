@@ -14,7 +14,7 @@ rather than copy wholesale
   inline `style="…"` attributes and the `<helmet><style>` block.
 - `assets/` — files uploaded to the design (images, fonts, media)
 - `support.js`, `vendor/react*.js` — the runtime that renders the
-  component in a browser; not part of the design.
+  component in a browser; not part of the design
 
 ## Uploaded files
 
